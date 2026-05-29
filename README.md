@@ -1,8 +1,5 @@
 # Hello, I'm Nicholas Mills 🙂
-Originally from Melbourne 🇦🇺, now living in London 🇬🇧.
-
-### I'm looking for work!
-I'm looking for roles at engineering-first companies focused on building beautiful products with even better people. I  ❤️ robust, distributed systems, collaborative teams, learning from people smarter than me & mentoring juniors.
+Originally from Melbourne 🇦🇺, now living in London 🇬🇧. I'm currently working at Deliveroo!
 
 👋 Feel free to say hello on [👉 LinkedIn](https://www.linkedin.com/in/nicholas-mills-melb)
 
